@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Basic Calculator</string>
+    <string name="title">Basic Calculator</string>
+    <string name="enter_value_1">Enter Value 1</string>
+    <string name="enter_value_2">Enter Value 2</string>
+    <string name="result_label">Result</string>
+    <string name="plus">+</string>
+    <string name="minus">-</string>
+    <string name="multiply">*</string>
+    <string name="divide">/</string>
+    <string name="modulo">%</string>
+    <string name="error_empty_values">Please enter both values</string>
+    <string name="error_div_zero">Cannot divide by zero</string>
+    <string name="error_mod_zero">Cannot modulo by zero</string>
+</resources>
